@@ -6,9 +6,7 @@
 
 \- \*\*Started\*\*: 4/03/2026
 
-\- \*\*Role\*\*: STUDENT	
+\- \*\*Role\*\*: STUDENT
 
-\- \*\*Hobbies\*\*: Sleeping and eating 
-
-
+\- \*\*Hobbies\*\*: Sleeping and eating
 
